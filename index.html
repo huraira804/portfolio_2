@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Huraira Editz | Portfolio</title>
+
+  <style>
+    /* ------------------ Animated Gradient Background ------------------ */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      overflow-x: hidden;
+      background: linear-gradient(-45deg, #ff0080, #ff8c00, #40e0d0, #8a2be2);
+      background-size: 400% 400%;
+      animation: gradientMove 8s ease infinite;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* ------------------ Header ------------------ */
+    header {
+      text-align: center;
+      padding: 100px 20px 50px;
+    }
+
+    header h1 {
+      font-size: 3.8em;
+      margin: 0;
+      background: linear-gradient(to right, #00fff0, #ff00ff, #ffcc00, #00ff88);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: textGlow 2s infinite alternate;
+    }
+
+    @keyframes textGlow {
+      0% { text-shadow: 0 0 10px #fff, 0 0 20px #ff00ff, 0 0 40px #00ffff; }
+      100% { text-shadow: 0 0 20px #fff, 0 0 40px #ffcc00, 0 0 80px #00ff88; }
+    }
+
+    header p {
+      font-size: 1.3em;
+      color: #fff;
+      animation: fadeIn 2s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* ------------------ Sections ------------------ */
+    section {
+      max-width: 900px;
+      margin: 80px auto;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 0 30px rgba(255,255,255,0.2);
+      backdrop-filter: blur(12px);
+      animation: fadeUp 1.5s ease;
+    }
+
+    @keyframes fadeUp {
+      from { transform: translateY(60px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2.2em;
+      background: linear-gradient(to right, #00fff0, #ff00ff, #ffcc00);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    section h2::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 4px;
+      background: linear-gradient(to right, #00ffcc, #ff00cc, #ffcc00);
+      border-radius: 2px;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { box-shadow: 0 0 5px #fff; }
+      to { box-shadow: 0 0 20px #ff00ff; }
+    }
+
+    /* ------------------ About ------------------ */
+    #about p {
+      font-size: 1.2em;
+      line-height: 1.8;
+      text-align: center;
+      color: #fff;
+      text-shadow: 0 0 10px rgba(255,255,255,0.3);
+    }
+
+    /* ------------------ Skills ------------------ */
+    .skills {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .skill {
+      background: linear-gradient(135deg, #ff00cc, #3333ff);
+      color: #fff;
+      padding: 20px 35px;
+      border-radius: 15px;
+      margin: 10px;
+      font-weight: bold;
+      font-size: 1.1em;
+      letter-spacing: 1px;
+      transition: all 0.4s ease;
+      box-shadow: 0 0 10px rgba(255,255,255,0.3);
+    }
+
+    .skill:hover {
+      transform: scale(1.1) rotate(2deg);
+      background: linear-gradient(135deg, #00ffcc, #ff9900);
+      box-shadow: 0 0 25px #fff;
+    }
+
+    /* ------------------ Contact ------------------ */
+    #contact form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    input, textarea {
+      padding: 14px;
+      border-radius: 12px;
+      border: none;
+      outline: none;
+      font-size: 1em;
+      background: rgba(255, 255, 255, 0.25);
+      color: #fff;
+      transition: 0.3s;
+    }
+
+    input:focus, textarea:focus {
+      background: rgba(255, 255, 255, 0.4);
+      box-shadow: 0 0 10px #fff;
+    }
+
+    button {
+      padding: 14px;
+      background: linear-gradient(90deg, #ff00ff, #00ffff, #ffcc00);
+      color: #111;
+      font-weight: bold;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.4s ease;
+      font-size: 1.1em;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+      color: #fff;
+      background: linear-gradient(90deg, #00ffcc, #ff0066, #ffff00);
+      box-shadow: 0 0 20px #fff;
+    }
+
+    /* ------------------ Footer ------------------ */
+    footer {
+      text-align: center;
+      padding: 40px;
+      font-size: 0.9em;
+      opacity: 0.8;
+      background: rgba(255, 255, 255, 0.1);
+      border-top: 1px solid rgba(255,255,255,0.2);
+      margin-top: 50px;
+    }
+
+    footer span {
+      background: linear-gradient(to right, #ff00ff, #00ffff, #ffcc00);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-weight: bold;
+    }
+
+    /* ------------------ Floating Animation ------------------ */
+    .floating {
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1 class="floating">Huraira Editz</h1>
+    <p>💻 Future Full Stack Developer | 🎨 Creative Editor | 🇵🇰 PTI Social Media Team</p>
+  </header>
+
+  <section id="about">
+    <h2>🌟 About Me</h2>
+    <p>
+      Hello! I'm <strong>Huraira</strong> — a passionate learner and future full stack developer.  
+      I love creating colorful, animated, and user-friendly websites that bring ideas to life.  
+      I'm also a dedicated member of the <strong>PTI Social Media Team</strong> and a creative video editor.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>🚀 My Skills</h2>
+    <div class="skills">
+      <div class="skill">HTML5</div>
+      <div class="skill">CSS3</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React</div>
+      <div class="skill">Node.js</div>
+      <div class="skill">MongoDB</div>
+      <div class="skill">UI/UX Design</div>
+      <div class="skill">Video Editing</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>📬 Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 <span>Huraira Editz</span> | Designed with ❤️, Colors, and Animations ✨
+  </footer>
+</body>
+</html>
